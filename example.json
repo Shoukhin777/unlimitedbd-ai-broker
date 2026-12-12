@@ -1,0 +1,41 @@
+{
+  "policy": {
+    "allow": [
+      "local-a",
+      "local-b"
+    ],
+    "task_classes": [
+      "summarize"
+    ],
+    "max_tokens": 4096
+  },
+  "request": {
+    "task": "summarize",
+    "tokens": 1000,
+    "capabilities": [
+      "text"
+    ]
+  },
+  "backends": [
+    {
+      "id": "local-a",
+      "healthy": true,
+      "priority": 1,
+      "context": 4096,
+      "remaining_tokens": 5000,
+      "capabilities": [
+        "text"
+      ]
+    },
+    {
+      "id": "local-b",
+      "healthy": false,
+      "priority": 2,
+      "context": 4096,
+      "remaining_tokens": 5000,
+      "capabilities": [
+        "text"
+      ]
+    }
+  ]
+}

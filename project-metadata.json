@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "name": "unlimitedbd-ai-broker",
+  "title": "UnlimitedBD AI Broker",
+  "summary": "Route a request through an explicit backend policy using health, capacity, capability and quota observations, with auditable refusals.",
+  "collection": "UnlimitedBD Labs",
+  "attribution": "Created and owned by Shoukhin.",
+  "license": "MIT",
+  "language": "Python",
+  "runtime": "Python 3.10+",
+  "dependencies": "Python standard library",
+  "interface": {
+    "kind": "cli",
+    "example": "python tool.py example.json",
+    "inputs": "A policy with permitted backend IDs and allowed task classes, a requested task and backend observations.",
+    "outputs": "Ordered eligible route candidates and per-backend denial reasons; no actual model invocation.",
+    "limitations": "Offline policy decision application. Caller-supplied health, quota and capability labels must be trustworthy. Does not contact models, authorize side effects, execute prompts or guarantee availability."
+  },
+  "source_files": [
+    "core.py",
+    "tool.py",
+    "example.json"
+  ],
+  "test_files": [
+    "test_core.py"
+  ],
+  "test_command": "python -m unittest -v",
+  "topics": [
+    "local-ai",
+    "model-routing",
+    "policy",
+    "broker",
+    "ai-orchestration",
+    "python",
+    "open-source",
+    "unlimitedbd-labs",
+    "automation"
+  ],
+  "hashtags": [
+    "#LocalAi",
+    "#ModelRouting",
+    "#Policy",
+    "#Broker",
+    "#AiOrchestration",
+    "#Python",
+    "#OpenSource",
+    "#UnlimitedbdLabs",
+    "#Automation"
+  ],
+  "docs": {
+    "readme": "README.md",
+    "llms": "llms.txt"
+  },
+  "discovery_text": "Route a request through an explicit backend policy using health, capacity, capability and quota observations, with auditable refusals. Inputs: A policy with permitted backend IDs and allowed task classes, a requested task and backend observations. Outputs: Ordered eligible route candidates and per-backend denial reasons; no actual model invocation. Limits: Offline policy decision application. Caller-supplied health, quota and capability labels must be trustworthy. Does not contact models, authorize side effects, execute prompts or guarantee availability.",
+  "metadata_format": "UnlimitedBD Labs custom discovery metadata; not execution authorization."
+}

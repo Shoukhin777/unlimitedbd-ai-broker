@@ -1,0 +1,18 @@
+# UnlimitedBD AI Broker
+
+> Route a request through an explicit backend policy using health, capacity, capability and quota observations, with auditable refusals.
+
+Created and owned by Shoukhin.
+
+- [README](README.md)
+- [Metadata](project-metadata.json)
+- [Core](core.py)
+- [CLI](tool.py)
+- [Tests](test_core.py)
+- [License](LICENSE)
+
+Inputs: A policy with permitted backend IDs and allowed task classes, a requested task and backend observations.
+
+Outputs: Ordered eligible route candidates and per-backend denial reasons; no actual model invocation.
+
+Limits: Offline policy decision application. Caller-supplied health, quota and capability labels must be trustworthy. Does not contact models, authorize side effects, execute prompts or guarantee availability.
